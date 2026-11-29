@@ -1,6 +1,14 @@
 {
   "itens": [
     {
+      "esporte": "Automobilismo (F1)",
+      "data": "2026-11-29",
+      "jogo": "Grand Prix do Catar",
+      "competicao": "Fórmula 1",
+      "funcao": "Repórter",
+      "link": "https://www.youtube.com/watch?v=hMEtcEpdDFI"
+    },
+    {
       "esporte": "Futebol",
       "data": "2026-11-28",
       "jogo": "Palmeiras x Estudiantes",
