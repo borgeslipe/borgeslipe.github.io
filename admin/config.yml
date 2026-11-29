@@ -25,6 +25,7 @@ collections:
             label_singular: "Notícia"
             name: "itens"
             widget: "list"
+            add_to_top: true
             summary: "{{fields.titulo}}"
             fields:
               - { label: "Título", name: "titulo", widget: "string" }
@@ -53,6 +54,7 @@ collections:
             label_singular: "Projeto"
             name: "itens"
             widget: "list"
+            add_to_top: true
             summary: "{{fields.nome}}"
             fields:
               - { label: "Nome do projeto", name: "nome", widget: "string" }
