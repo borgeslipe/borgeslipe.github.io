@@ -1,6 +1,13 @@
 {
   "itens": [
     {
+      "esporte": "Automobilismo (F1)",
+      "data": "2026-11-27",
+      "programa": "Papo de Box",
+      "funcao": "Produtor",
+      "link": "https://www.youtube.com/watch?v=dyjVUpbk0mI"
+    },
+    {
       "esporte": "Futebol",
       "data": "2026-11-16",
       "programa": "Bem, Alunos!",
