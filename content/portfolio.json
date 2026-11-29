@@ -1,3 +1,36 @@
 {
-  "itens": []
+  "itens": [
+    {
+      "link": "https://www.fcs.uerj.br/bets-no-futebol-e-os-supersalarios",
+      "veiculo": "Faculdade de Comunicação Social da UERJ (FCS)",
+      "tipo": "Texto",
+      "data": "2026-10-12",
+      "titulo": "Bets no futebol: e os supersalários?",
+      "resumo": "Os clubes do futebol brasileiro tiveram os contratos com as casas de apostas suspendidos ou rompidos após a Medida Provisória 1.394 em 25 de setembro deste ano. A medida proíbe apostas de quota fixa e a sua divulgação em território nacional, fazendo com que as equipes recorram a diferentes formas de cobrir o prejuízo, que pode desaguar nos salários elevados dos jogadores. "
+    },
+    {
+      "link": "https://www.fcs.uerj.br/da-segunda-divisao-as-noites-europeias",
+      "tipo": "Texto",
+      "veiculo": "Faculdade de Comunicação Social da UERJ (FCS)",
+      "data": "2026-09-04",
+      "resumo": "O Torreense, de Portugal, foi campeão na última temporada da Taça de Portugal, a copa do país, batendo o time do Sporting, o até então atual campeão, por 2 a 1. Assim, conseguiu a classificação direta para a Europa League, mas no playoff de acesso para a primeira divisão portuguesa acabou derrotado, e vai ter de conciliar a competição continental com o segundo escalão do futebol de seu país.",
+      "titulo": "Da segunda divisão às noites europeias"
+    },
+    {
+      "link": "https://www.fcs.uerj.br/brasileiros-e-selecao-uma-relacao-de-alto-e-baixo",
+      "titulo": "Brasileiros e seleção: uma relação de alto e baixo",
+      "tipo": "Texto",
+      "veiculo": "Faculdade de Comunicação Social da UERJ (FCS)",
+      "resumo": "Faltando menos de um mês para a Copa do Mundo, os países começam a se preparar para o maior evento do futebol, desde fan fest, figurinhas, ruas pintadas e a ansiedade para a bola rolar.",
+      "data": "2026-05-15"
+    },
+    {
+      "link": "https://www.fcs.uerj.br/entrando-na-mente-dos-atletas-a-pressao-na-era-das-redes",
+      "veiculo": "Faculdade de Comunicação Social da UERJ (FCS)",
+      "tipo": "Texto",
+      "titulo": "Entrando na mente dos atletas: a pressão na era das redes",
+      "resumo": "O esporte de alto rendimento vem se profissionalizando mais com a passagem do tempo, com atletas sendo mais exigidos nos aspectos físicos e mentais, e contando com a tecnologia e profissionais para se adaptarem às novas realidades.",
+      "data": "2026-04-04"
+    }
+  ]
 }
