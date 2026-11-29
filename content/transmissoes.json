@@ -2,6 +2,22 @@
   "itens": [
     {
       "esporte": "Futebol",
+      "data": "2026-11-28",
+      "jogo": "Palmeiras x Estudiantes",
+      "competicao": "Libertadores",
+      "funcao": "Repórter Palmeiras",
+      "link": "https://www.youtube.com/watch?v=Hm5CenxnGG4"
+    },
+    {
+      "esporte": "Futebol",
+      "data": "2026-11-26",
+      "jogo": "São Paulo x Remo",
+      "competicao": "Brasileirão",
+      "funcao": "Repórter São Paulo",
+      "link": "https://www.youtube.com/watch?v=PiUoiYxE1IE&t=0s"
+    },
+    {
+      "esporte": "Futebol",
       "data": "2026-11-21",
       "jogo": "Palmeiras x Flamengo",
       "competicao": "Brasileirão",
